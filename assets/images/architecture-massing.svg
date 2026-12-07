@@ -2,6 +2,17 @@
   <title id="title">Isometric architectural massing study</title>
   <desc id="desc">A minimal monochrome architectural volume assembling above a fine site grid.</desc>
   <defs>
+    <style>
+      @keyframes assemble-foundation{from{transform:translateY(26px)}to{transform:translateY(0)}}
+      @keyframes assemble-wing{from{transform:translateY(44px)}to{transform:translateY(0)}}
+      @keyframes assemble-main{from{transform:translateY(56px)}to{transform:translateY(0)}}
+      @keyframes assemble-roof{from{transform:translateY(-40px)}to{transform:translateY(0)}}
+      .foundation{animation:assemble-foundation 1.35s cubic-bezier(.2,.8,.2,1) both}
+      .side-wing{animation:assemble-wing 1.5s .18s cubic-bezier(.2,.8,.2,1) both}
+      .main-volume{animation:assemble-main 1.8s .28s cubic-bezier(.2,.8,.2,1) both}
+      .roof-plane{animation:assemble-roof 1.15s .95s cubic-bezier(.2,.8,.2,1) both}
+      @media(prefers-reduced-motion:reduce){.foundation,.side-wing,.main-volume,.roof-plane{animation:none!important;transform:none!important}}
+    </style>
     <linearGradient id="face-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".19"/>
       <stop offset="1" stop-color="#fff" stop-opacity=".035"/>
@@ -22,7 +33,6 @@
   </g>
 
   <g class="foundation" stroke="#fff" stroke-width="1.6" stroke-linejoin="round">
-    <animateTransform attributeName="transform" type="translate" values="0 26;0 0" dur="1.35s" begin="0s" fill="freeze"/>
     <path d="m218 520 332-191 332 191-332 191-332-191Z" fill="#fff" fill-opacity=".055"/>
     <path d="m218 520 332 191v32L218 552v-32Z" fill="url(#face-shadow)"/>
     <path d="m550 711 332-191v32L550 743v-32Z" fill="#fff" fill-opacity=".045"/>
@@ -30,7 +40,6 @@
   </g>
 
   <g class="side-wing" stroke="#fff" stroke-width="1.6" stroke-linejoin="round">
-    <animateTransform attributeName="transform" type="translate" values="0 44;0 0" dur="1.5s" begin=".18s" fill="freeze"/>
     <path d="m310 394 126-73 126 73-126 73-126-73Z" fill="url(#face-light)"/>
     <path d="m310 394 126 73v112l-126-73V394Z" fill="url(#face-shadow)"/>
     <path d="m436 467 126-73v112l-126 73V467Z" fill="#fff" fill-opacity=".045"/>
@@ -41,7 +50,6 @@
   </g>
 
   <g class="main-volume" stroke="#fff" stroke-width="1.8" stroke-linejoin="round">
-    <animateTransform attributeName="transform" type="translate" values="0 56;0 0" dur="1.8s" begin=".28s" fill="freeze"/>
     <path d="m427 303 173-100 173 100-173 100-173-100Z" fill="url(#face-light)"/>
     <path d="m427 303 173 100v188L427 491V303Z" fill="url(#face-shadow)"/>
     <path d="m600 403 173-100v188L600 591V403Z" fill="#fff" fill-opacity=".055"/>
@@ -59,7 +67,6 @@
   </g>
 
   <g class="roof-plane" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
-    <animateTransform attributeName="transform" type="translate" values="0 -40;0 0" dur="1.15s" begin=".95s" fill="freeze"/>
     <path d="m397 294 203-117 203 117-30 18-173-100-173 100-30-18Z" fill="#fff" fill-opacity=".12"/>
     <path d="m600 177 0 19m-203 98 0 15m406-15v15" stroke-opacity=".4"/>
   </g>
