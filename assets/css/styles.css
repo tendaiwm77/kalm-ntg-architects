@@ -145,3 +145,27 @@ h1,h2,h3,h4{font-family:'Geist','Manrope',Arial,sans-serif}
 @keyframes massingFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(max-width:760px){.hero-inner:before{inset:30% -12% -3% 12%;opacity:.2;background-position:right center}}
 @media(prefers-reduced-motion:reduce){.hero-inner:before{animation:none;clip-path:none}}
+
+
+/* Scroll-linked trade scenes: monochrome axonometric illustrations */
+body[data-motion]{--service-scene:none;--scene-x:50%;--scene-y:50%}
+body[data-motion="roofing"]{--service-scene:url('../images/motion-roofing.svg');--scene-x:77%;--scene-y:52%}
+body[data-motion="electrical"]{--service-scene:url('../images/motion-electrical.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="plumbing"]{--service-scene:url('../images/motion-plumbing.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="finishes"]{--service-scene:url('../images/motion-finishes.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="building"]{--service-scene:url('../images/motion-building.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="construction"]{--service-scene:url('../images/motion-construction.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="supervision"]{--service-scene:url('../images/motion-supervision.svg');--scene-x:78%;--scene-y:52%}
+body[data-motion="services"]{--service-scene:url('../images/motion-services.svg');--scene-x:78%;--scene-y:52%}
+.page-hero>.container{isolation:isolate}
+.page-hero>.container>*{position:relative;z-index:2}
+.page-hero>.container::after{content:"";position:absolute;z-index:1;pointer-events:none;width:min(64vw,760px);aspect-ratio:1100/760;right:-2vw;top:50%;background-image:var(--service-scene);background-size:contain;background-position:center;background-repeat:no-repeat;opacity:.92;filter:drop-shadow(0 26px 26px rgba(0,0,0,.24));transform:translate3d(0,-46%,0) rotate(-4deg);transform-origin:center;animation:service-scene-drift linear both;animation-timeline:view(block);animation-range:entry 0% exit 100%}
+@keyframes service-scene-drift{0%{transform:translate3d(0,-38%,0) rotate(-8deg) scale(.84)}50%{transform:translate3d(-2vw,-50%,0) rotate(0) scale(1)}100%{transform:translate3d(1vw,-62%,0) rotate(7deg) scale(1.09)}}
+body[data-motion="electrical"] .page-hero>.container::before{content:"";position:absolute;z-index:3;pointer-events:none;left:62%;top:58%;width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 8px 4px rgba(255,255,255,.9),0 0 28px 12px rgba(255,255,255,.44);animation:spark-travel linear both;animation-timeline:view(block);animation-range:entry 0% exit 100%}
+@keyframes spark-travel{0%{transform:translate3d(0,10px,0);opacity:.2}15%{opacity:1}50%{transform:translate3d(11vw,-5px,0);opacity:1}100%{transform:translate3d(22vw,-18px,0);opacity:.15}}
+body[data-motion="architecture"] main>.section:first-child .section-head{position:relative;isolation:isolate;min-height:320px;align-items:center}
+body[data-motion="architecture"] main>.section:first-child .section-head>*{position:relative;z-index:2}
+body[data-motion="architecture"] main>.section:first-child .section-head::after{content:"";position:absolute;z-index:1;pointer-events:none;right:0;top:50%;width:min(54vw,650px);aspect-ratio:1100/760;background:url('../images/architecture-massing.svg') center/contain no-repeat;opacity:.88;transform:translateY(-50%) rotate(-5deg);animation:service-scene-drift linear both;animation-timeline:view(block);animation-range:entry 0% exit 100%}
+@media(max-width:760px){.page-hero>.container::after{width:88vw;right:-15vw;top:auto;bottom:-52px;opacity:.64;transform:translate3d(0,0,0) rotate(-3deg)}.page-hero>.container{padding-bottom:185px}body[data-motion="electrical"] .page-hero>.container::before{left:34%;top:auto;bottom:85px;animation-name:spark-travel-mobile}@keyframes spark-travel-mobile{0%{transform:translateX(0);opacity:.2}15%{opacity:1}100%{transform:translateX(45vw);opacity:.15}}body[data-motion="architecture"] main>.section:first-child .section-head{min-height:0;padding-bottom:170px}body[data-motion="architecture"] main>.section:first-child .section-head::after{width:90vw;right:-12vw;top:auto;bottom:-70px;transform:none}}
+@supports not (animation-timeline:view()){.page-hero>.container::after,body[data-motion="architecture"] main>.section:first-child .section-head::after,body[data-motion="electrical"] .page-hero>.container::before{animation:none}}
+@media(prefers-reduced-motion:reduce){.page-hero>.container::after,body[data-motion="architecture"] main>.section:first-child .section-head::after,body[data-motion="electrical"] .page-hero>.container::before{animation:none!important;transform:translateY(-46%) rotate(-3deg)}}
