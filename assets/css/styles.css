@@ -141,7 +141,7 @@ h1,h2,h3,h4{font-family:'Cabinet Grotesk','Manrope',Arial,sans-serif}
 
 /* SVG & 3D Design: assembled axonometric study, animated with the existing MotionDesign treatment. */
 h1,h2,h3,h4{font-family:'Geist','Manrope',Arial,sans-serif}
-.hero-inner:before{inset:2% -34% -8% 28%;background-image:url('../images/architecture-massing.svg?v=20261207-3d-study');opacity:.48;animation:blueprintReveal 2.2s .3s cubic-bezier(.2,.8,.2,1) forwards,massingFloat 9s 2.8s ease-in-out infinite}
+.hero-inner:before{inset:2% -34% -8% 28%;background-image:url('../images/architecture-massing.svg?v=20261207-assembly-motion');opacity:.48;animation:blueprintReveal 2.2s .3s cubic-bezier(.2,.8,.2,1) forwards,massingFloat 9s 2.8s ease-in-out infinite}
 @keyframes massingFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(max-width:760px){.hero-inner:before{inset:30% -12% -3% 12%;opacity:.2;background-position:right center}}
 @media(prefers-reduced-motion:reduce){.hero-inner:before{animation:none;clip-path:none}}
