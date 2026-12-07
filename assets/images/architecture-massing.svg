@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Isometric architectural massing study</title>
+  <desc id="desc">A minimal monochrome architectural volume assembling above a fine site grid.</desc>
+  <defs>
+    <linearGradient id="face-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="face-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".095"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".015"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke="#fff" stroke-opacity=".24" stroke-width="1">
+    <path d="M102 604 550 345 998 604 550 721 102 604Z"/>
+    <path d="m155 604 395-228 395 228M210 618l340-196 340 196M265 632l285-164 285 164M320 646l230-132 230 132M375 660l175-101 175 101" stroke-dasharray="2 10"/>
+    <path d="m550 345 0 31M102 604v25M998 604v25M550 721v24"/>
+  </g>
+  <g stroke="#fff" stroke-opacity=".48" stroke-width="1.5">
+    <path d="m550 731 0 15m-8-7h16M102 614l-9 5m5-12 8 14M998 614l9 5m-5-12-8 14"/>
+  </g>
+
+  <g class="foundation" stroke="#fff" stroke-width="1.6" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 26;0 0" dur="1.35s" begin="0s" fill="freeze"/>
+    <path d="m218 520 332-191 332 191-332 191-332-191Z" fill="#fff" fill-opacity=".055"/>
+    <path d="m218 520 332 191v32L218 552v-32Z" fill="url(#face-shadow)"/>
+    <path d="m550 711 332-191v32L550 743v-32Z" fill="#fff" fill-opacity=".045"/>
+    <path d="m218 520 332 191 332-191"/>
+  </g>
+
+  <g class="side-wing" stroke="#fff" stroke-width="1.6" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 44;0 0" dur="1.5s" begin=".18s" fill="freeze"/>
+    <path d="m310 394 126-73 126 73-126 73-126-73Z" fill="url(#face-light)"/>
+    <path d="m310 394 126 73v112l-126-73V394Z" fill="url(#face-shadow)"/>
+    <path d="m436 467 126-73v112l-126 73V467Z" fill="#fff" fill-opacity=".045"/>
+    <path d="m293 388 143-83 143 83" stroke-opacity=".65"/>
+    <path d="m310 394 126 73 126-73"/>
+    <path d="m436 493 0 102m-126-83 126 73 126-73" stroke-opacity=".38"/>
+    <path d="m350 417 0 83m39-60 0 83" stroke-opacity=".38"/>
+  </g>
+
+  <g class="main-volume" stroke="#fff" stroke-width="1.8" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 56;0 0" dur="1.8s" begin=".28s" fill="freeze"/>
+    <path d="m427 303 173-100 173 100-173 100-173-100Z" fill="url(#face-light)"/>
+    <path d="m427 303 173 100v188L427 491V303Z" fill="url(#face-shadow)"/>
+    <path d="m600 403 173-100v188L600 591V403Z" fill="#fff" fill-opacity=".055"/>
+    <path d="m409 297 191-110 191 110" stroke-opacity=".74"/>
+    <path d="m427 303 173 100 173-100"/>
+
+    <path d="m458 321 111 64v132l-111-64V321Z" fill="#fff" fill-opacity=".035" stroke-opacity=".42"/>
+    <path d="m481 349 68 39v74l-68-39v-74Z" stroke-opacity=".62"/>
+    <path d="m458 448 111 64m-111-15 111 64" stroke-opacity=".32"/>
+    <path d="m629 389 105-61v132l-105 61V389Z" fill="#fff" fill-opacity=".08" stroke-opacity=".56"/>
+    <path d="m650 405 63-37v83l-63 37v-83Z" stroke-opacity=".5"/>
+    <path d="m629 521 105-61m-105 85 105-61" stroke-opacity=".3"/>
+    <path d="m600 403 0 188" stroke-opacity=".46"/>
+    <path d="m409 491 191 110 191-110" stroke-opacity=".65"/>
+  </g>
+
+  <g class="roof-plane" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 -40;0 0" dur="1.15s" begin=".95s" fill="freeze"/>
+    <path d="m397 294 203-117 203 117-30 18-173-100-173 100-30-18Z" fill="#fff" fill-opacity=".12"/>
+    <path d="m600 177 0 19m-203 98 0 15m406-15v15" stroke-opacity=".4"/>
+  </g>
+
+  <g stroke="#fff" stroke-opacity=".48" stroke-width="1">
+    <path d="m850 343 46-27m-46 27v25m46-52v25m-46 2 46-27" stroke-dasharray="3 6"/>
+    <path d="m891 314 18-10m-9 5v18"/>
+  </g>
+</svg>
+
