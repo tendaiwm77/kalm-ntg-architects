@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" fill="none" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Isometric architectural massing study</title>
   <desc id="desc">A minimal monochrome architectural volume assembling above a fine site grid.</desc>
   <defs>
@@ -69,4 +69,3 @@
     <path d="m891 314 18-10m-9 5v18"/>
   </g>
 </svg>
-
